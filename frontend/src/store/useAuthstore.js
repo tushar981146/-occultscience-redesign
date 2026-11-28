@@ -12,7 +12,7 @@ export const useAuthStore = create((set) => ({
     set({ isCheckingAuth: true, authCheckError: null });
 
     try {
-      const res = await axiosInstance.get('/auth/check-auth');
+      const res = await axiosInstance.get('/api/auth/check-auth');
       set({ authUser: res.data });
     } catch (error) {
       if (error.response?.status === 401) {
@@ -32,7 +32,7 @@ export const useAuthStore = create((set) => ({
     set({ isLoggingUp: true });
 
     try {
-      const res = await axiosInstance.post('/auth/login', {
+      const res = await axiosInstance.post('/api/auth/login', {
         role,
         identity: email,
         password,
@@ -50,7 +50,7 @@ export const useAuthStore = create((set) => ({
     set({ isLoggingOut: true });
 
     try {
-      await axiosInstance.post('/auth/logout');
+      await axiosInstance.post('/api/auth/logout');
       set({ authUser: null, authCheckError: null });
     } catch (error) {
       throw new Error(error.response?.data?.message || 'Logout failed');
