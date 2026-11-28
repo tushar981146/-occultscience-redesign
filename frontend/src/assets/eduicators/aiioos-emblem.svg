@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="29" stroke="#E5BF5B" stroke-width="2" />
+  <circle cx="32" cy="32" r="24" stroke="#E5BF5B" stroke-width="1" stroke-opacity="0.45" />
+  <path
+    d="M32 10L36.8 23.2L50 28L36.8 32.8L32 46L27.2 32.8L14 28L27.2 23.2L32 10Z"
+    stroke="#E5BF5B"
+    stroke-width="1.75"
+    stroke-linejoin="round"
+    fill="#E5BF5B"
+    fill-opacity="0.14"
+  />
+  <circle cx="32" cy="28" r="4.5" fill="#E5BF5B" />
+  <text
+    x="32"
+    y="54.5"
+    text-anchor="middle"
+    fill="#E5BF5B"
+    font-family="Georgia, serif"
+    font-size="8.5"
+    font-weight="700"
+    letter-spacing="1.2"
+  >
+    AIIOOS
+  </text>
+</svg>

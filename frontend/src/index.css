@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.material-symbols-outlined {
+  direction: ltr;
+  display: inline-block;
+  font-family: "Material Symbols Outlined";
+  font-feature-settings: "liga";
+  font-style: normal;
+  font-variation-settings: "FILL" 0, "GRAD" 0, "opsz" 24, "wght" 400;
+  letter-spacing: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+}
+
+@theme {
+  --color-primary: #75530d;
+  --color-on-primary: #fffdf7;
+  --color-primary-container: #f1dfb5;
+  --color-secondary-fixed-dim: #c9ad6c;
+  --color-accent-gold: #d7b75a;
+  --color-surface: #faf7ef;
+  --color-surface-cream: #faf7ef;
+  --color-surface-obsidian: #171611;
+  --color-on-surface: #211f1a;
+  --color-on-primary-container: #3b2b08;
+  --color-inverse-on-surface: #f2efe7;
+  --color-on-surface-variant: #5e5a50;
+  --color-surface-variant: #e9e3d7;
+  --color-surface-container: #f7f3eb;
+  --color-surface-container-high: #e8e2d5;
+  --color-surface-container-lowest: #fffdf8;
+  --color-surface-container-low: #f3efe6;
+  --color-inverse-surface: #292720;
+  --color-outline-variant: #827d70;
+  --color-error: #b3261e;
+  --color-tertiary-fixed-dim: #e6b9b3;
+
+  --text-display-lg: 3.5rem;
+  --text-headline-lg: 2rem;
+  --text-headline-md: 1.75rem;
+  --text-headline-sm: 1.5rem;
+  --text-body-lg: 1.125rem;
+  --text-body-md: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-label-lg: 1rem;
+  --text-label-sm: 0.75rem;
+
+  --font-headline-sm: Georgia, "Times New Roman", serif;
+  --font-display-serif: Georgia, "Times New Roman", serif;
+}
+
+.dark {
+  --color-primary: #d7b75a;
+  --color-on-primary: #211f1a;
+  --color-primary-container: #594819;
+  --color-secondary-fixed-dim: #d7b75a;
+  --color-accent-gold: #e2c76f;
+  --color-surface: #171611;
+  --color-surface-cream: #171611;
+  --color-surface-obsidian: #171611;
+  --color-on-surface: #f2efe7;
+  --color-on-primary-container: #f7e9c2;
+  --color-inverse-on-surface: #f2efe7;
+  --color-on-surface-variant: #c3bcae;
+  --color-surface-variant: #39362d;
+  --color-surface-container: #292720;
+  --color-surface-container-high: #39362d;
+  --color-surface-container-lowest: #211f1a;
+  --color-surface-container-low: #211f1a;
+  --color-inverse-surface: #292720;
+  --color-outline-variant: #777263;
+  --color-error: #ffb4ab;
+  --color-tertiary-fixed-dim: #ffb4ab;
+}
